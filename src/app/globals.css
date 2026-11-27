@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/source-serif-4";
+
+/* Design tokens — every colour/font in the UI comes from here */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, serif;
+
+  --color-brand-50: #f1f7f1;
+  --color-brand-100: #e3efe3;
+  --color-brand-200: #c4dcc5;
+  --color-brand-500: #2f7a3a;
+  --color-brand-600: #24652e;
+  --color-brand-700: #1d5226;
+  --color-brand-800: #1a4421;
+  --color-brand-900: #14361a;
+
+  --color-gold-100: #f8efd6;
+  --color-gold-200: #f0dfae;
+  --color-gold-500: #d9a82e;
+
+  --color-alert-600: #d12c2c;
+
+  --color-ink: #1b1f1c;
+  --color-muted: #5d655f;
+  --color-line: #e3e6e3;
+  --color-surface: #f6f5f0;
+
+  --container-site: 76rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold-500;
+  }
+}
